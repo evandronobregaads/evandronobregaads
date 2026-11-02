@@ -1,17 +1,48 @@
-## Hello (World) / Olá (Mundo)
-## Welcome / Bem-vindo(a) 😁
+# Hello, World! 👋
 
- <div>
-   <a href="https://github.com/evandronobregaads">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=evandronobregaads&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evandronobregaads&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
-<!-- <div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div> -->
+### Olá, eu sou Evandro Nóbrega!
+
+**Arquiteto e Urbanista | Estudante de Análise e Desenvolvimento de Sistemas | Explorando novas possibilidades através da Tecnologia**
+
+---
+
+### 👨‍💻 Sobre mim
+
+Sou um profissional em transição de carreira, conectando minha experiência em **Arquitetura e Urbanismo** com minha formação em **Análise e Desenvolvimento de Sistemas**.
+
+Acredito que arquitetura e tecnologia compartilham um mesmo princípio: transformar problemas complexos em soluções inteligentes, funcionais e centradas nas pessoas.
+
+Atualmente, estou construindo minha trajetória no desenvolvimento de software, aprofundando conhecimentos em programação, engenharia de software, bancos de dados, experiência do usuário e inteligência artificial.
+
+Tenho interesse em transformar ideias em produtos digitais que resolvam problemas reais.
+
+### 🚀 O que estou explorando
+
+- **Desenvolvimento de Software:** Java, Python e tecnologias web.
+- **Engenharia de Software:** requisitos, modelagem de sistemas e metodologias ágeis.
+- **UX/UI Design:** experiências digitais intuitivas, acessíveis e centradas no usuário.
+- **Banco de Dados:** modelagem, SQL e organização de informações.
+- **Inteligência Artificial:** aplicações de IA e automação de processos.
+
+### 💡 Projetos e experiências
+
+**Nexlar** — Proposta de plataforma digital para modernizar a experiência de locação imobiliária.
+
+**Prioris** — Sistema web de produtividade, foco e gestão de prioridades.
+
+**Emprestaê** — Plataforma de compartilhamento e aluguel de ferramentas e equipamentos.
+
+**Java & POO** — Repositório dedicado à prática e evolução dos conhecimentos em programação orientada a objetos.
+
+### 🎯 Meu objetivo
+
+Construir uma carreira sólida em tecnologia, desenvolvendo competências técnicas, pensamento crítico e capacidade de criar soluções inovadoras.
+
+Mais do que aprender linguagens de programação, quero compreender como projetar e desenvolver sistemas que façam a diferença.
+
+---
+
+**Projetando ideias. Desenvolvendo soluções. Evoluindo a cada commit.** 🚀
  
 <br>
   
